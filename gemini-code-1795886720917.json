@@ -1,0 +1,65 @@
+{
+  "users": [
+    {
+      "email": "romario.pekasi@ekayanagentabangsa.sch.id",
+      "nama": "Mario",
+      "department": "GA",
+      "role": "GA_ADMIN",
+      "status": "ACTIVE"
+    },
+    {
+      "email": "johanes@ekayanagentabangsa.sch.id",
+      "nama": "Jaya",
+      "department": "GA",
+      "role": "USER",
+      "status": "ACTIVE"
+    }
+  ],
+  "rooms": [
+    { "id": "ROOM001", "name": "Auditorium", "capacity": 100, "location": "Lantai 4", "status": "ACTIVE" },
+    { "id": "ROOM002", "name": "Pos Security", "capacity": 1, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM003", "name": "Ruang Marketing / Ruang Tunggu", "capacity": 10, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM004", "name": "UKS / Infirmary Room", "capacity": 10, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM005", "name": "Ananda Jr. Creativity Center / PlayGround", "capacity": 30, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM006", "name": "Smart Computer Laboratory", "capacity": 30, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM007", "name": "Counseling Office", "capacity": 5, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM008", "name": "K1 Integrity", "capacity": 20, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM009", "name": "K1 Joy", "capacity": 20, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM010", "name": "K1 Valuable", "capacity": 20, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM011", "name": "K2 Innovative", "capacity": 20, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM012", "name": "Admin Room", "capacity": 20, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM013", "name": "Teachers Room", "capacity": 20, "location": "Lantai 1", "status": "ACTIVE" },
+    { "id": "ROOM014", "name": "Gudang / Storage Room", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM015", "name": "K2 Happiness", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM016", "name": "K2 Harmony", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM017", "name": "K3 Peace", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM018", "name": "K3 Compassion", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM019", "name": "K3 Responsible", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM020", "name": "1A Primary", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM021", "name": "1B Primary", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM022", "name": "1C Primary", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM023", "name": "2A Primary", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM024", "name": "2B Primary", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM025", "name": "2C Primary", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM026", "name": "Ruang Kelas / Ruang Server", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" },
+    { "id": "ROOM027", "name": "Ruang Hening", "capacity": 20, "location": "Lantai 2", "status": "ACTIVE" }
+  ],
+  "bookings": [
+    {
+      "Booking_ID": "EGB-PR-20261201-001",
+      "Nama": "Mario",
+      "Email": "romario.pekasi@ekayanagentabangsa.sch.id",
+      "Department": "GA",
+      "rawRoomId": "ROOM001",
+      "Room_ID": "Auditorium (Lantai 4)",
+      "rawDate": "2026-12-01",
+      "Tanggal_Peminjaman": "01/12/2026",
+      "Jam_Mulai": "13:04",
+      "Jam_Selesai": "14:04",
+      "Keperluan": "Open House",
+      "Catatan_Barang": "",
+      "Status": "PENDING"
+    }
+  ],
+  "newItems": []
+}
